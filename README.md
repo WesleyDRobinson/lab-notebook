@@ -188,6 +188,11 @@ Response: `{ "notebook_id": "...", "blocks": [...], "created_at": "..." }`
        § Basic version control functionality (e.g., viewing previous versions).
        § Note: the POC should be done just to prove feasibility of the solution
        and be very lightweight.
+    Overview:
+   ![Notebook Demo.png](src/assets/imgs/Notebook%20Demo.png)
+
+  Edit Order active ("..." handles appear):
+  ![ReorderBlocks Active.png](src/assets/imgs/ReorderBlocks%20Active.png)
 
 ## Versioning Strategy: 
   - git for application
@@ -197,6 +202,8 @@ Response: `{ "notebook_id": "...", "blocks": [...], "created_at": "..." }`
   Content changes will be tracked in the Notebook and Block Documents themselves.
   Versioning will be implemented automatically in the API, as changes to blocks will be appended to "previous_content"
   History viewing and Rollback will be a service called from the API route controllers.
+  Version History:
+  ![NotebookVersionHistory.png](src/assets/imgs/NotebookVersionHistory.png)
 
 ## Presentation:
    o Prepare a concise presentation for a 30-minute in-person session.

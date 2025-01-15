@@ -18,8 +18,7 @@ export const ListBlock: React.FC<ListBlockProps> = ({block, ordering}) => {
                     </li>
                 ))}
                 <li className="pa2">
-                    <NewBlockHidden handleClick={() => {
-                    }}/>
+                    <NewBlockHidden handleClick={() => {console.log('create new ListItem')}}/>
                 </li>
             </ul>
         </div>

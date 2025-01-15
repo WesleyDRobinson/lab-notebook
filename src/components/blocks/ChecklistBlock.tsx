@@ -13,7 +13,6 @@ export const ChecklistBlock: React.FC<ChecklistBlockProps> = ({block, ordering})
 
     const toggleItemCompletion = (id: string) => {
         setItems(items.map(item => {
-            console.log({item,id})
             return item.id === id ? {...item, completed: !item.completed} : item
         }));
     };
@@ -37,7 +36,7 @@ export const ChecklistBlock: React.FC<ChecklistBlockProps> = ({block, ordering})
                     </li>
                 ))}
                 <li className="pa2">
-                    <NewBlockHidden handleClick={() => {}}/>
+                    <NewBlockHidden handleClick={() => {console.log('create new ChecklistItem')}}/>
                 </li>
             </ul>
         </div>
